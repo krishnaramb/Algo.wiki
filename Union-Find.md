@@ -8,22 +8,22 @@
   * Union Command: connects two objs
   * Find/Connected Querry: is there a path connecting the two objects?
 
-![dynamic_connectivity](Images\fig1.PNG)
+![dynamic_connectivity](Images/fig1.PNG)
 
 ## Modeling the connections
 Connected components. Maximal set of objects that are mutually
 connected.
-![fig2](Images\fig2.PNG)
+![fig2](Images/fig2.PNG)
 
 ## Implementing the operations
 **Find query.** Check if two objects are in the same component.
 
 **Union command.** Replace components containing two objects
 with their union.
-![fig3](Images\fig3.PNG)
+![fig3](Images/fig3.PNG)
 
 ## Union-find data type (API)
-![fig4](Images\fig4.PNG)
+![fig4](Images/fig4.PNG)
 
 ## Dynamic-connectivity client
 * Read in number of objects N from standard input.
@@ -50,7 +50,7 @@ with their union.
     }
   }
 ```
-![fig5](Images\fig5.PNG)
+![fig5](Images/fig5.PNG)
 
 ## Quick find(eager approach)  
 **Data structure.**  
