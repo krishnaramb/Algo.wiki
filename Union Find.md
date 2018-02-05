@@ -8,4 +8,4 @@
   * Union Command: connects two objs
   * Find/Connected Querry: is there a path connecting the two objects?
 
-[[Images/fig1.png]]
+[[Images\fig1.PNG]]
