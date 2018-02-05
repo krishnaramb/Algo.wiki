@@ -50,3 +50,9 @@ with their union.
     }
   }
 ```
+![fig5](Images\fig5.PNG)
+
+## Quick find(eager approach)  
+**Data structure.**  
+* Integer array `id[] `of length `N`.
+* Interpretation: p and q are connected iff they have the same id.
