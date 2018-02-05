@@ -1,4 +1,4 @@
-# Welcome to my page of learning Algo
+## Welcome to my page of learning Algo
 
 I will be posting the materials that I will learn during my class of Algorith-part1 by Robert Sedgewick.
 
