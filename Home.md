@@ -12,3 +12,5 @@ After talking to bikash Dai, the following needs to be done extensivley.
 * try to read in group and prepare for mock Interview
 * start from geekforgeeks and cracking the coding Interview
 * practice from [https://leetcode.com/](https://leetcode.com/)
+* lean about dynamic programming
+* In depth knowledge of pointers
