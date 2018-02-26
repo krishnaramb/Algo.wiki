@@ -14,3 +14,4 @@ After talking to bikash Dai, the following needs to be done extensivley.
 * practice from [https://leetcode.com/](https://leetcode.com/)
 * lean about dynamic programming
 * In depth knowledge of pointers
+* multi-threading, thread synchronization processes etc...good concept
