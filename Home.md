@@ -16,4 +16,5 @@ After talking to bikash Dai, the following needs to be done extensivley.
 * In depth knowledge of pointers
 * multi-threading, thread synchronization processes etc...good concept
 
-Dynamic programming: listen to the eric lecture on youtube.. for concept.. for practice visit [https://www.topcoder.com/community/data-science/data-science-tutorials/dynamic-programming-from-novice-to-advanced/](https://www.topcoder.com/community/data-science/data-science-tutorials/dynamic-programming-from-novice-to-advanced/)
+* Dynamic programming: listen to the eric lecture on youtube.. for concept.. for practice visit [https://www.topcoder.com/community/data-science/data-science-tutorials/dynamic-programming-from-novice-to-advanced/](https://www.topcoder.com/community/data-science/data-science-tutorials/dynamic-programming-from-novice-to-advanced/)
+* [https://www.hackerrank.com/challenges/coin-change/problem](https://www.hackerrank.com/challenges/coin-change/problem)
